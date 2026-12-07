@@ -1,1 +1,1 @@
-
+The blog's article photos are currently loaded from Unsplash URLs in the HTML, so the site needs an internet connection to display them. Replace those URLs with locally saved images here if you want the images bundled with the site.
